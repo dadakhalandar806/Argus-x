@@ -1,0 +1,58 @@
+# dependencies
+node_modules
+/.pnp
+.pnp.*
+.yarn/*
+mini-services/argus-cv/node_modules/
+
+# python venvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# next.js
+/.next/
+/out/
+
+# production / builds
+/build
+server.log
+
+# ARGUS-X runtime data (regenerated on first boot: demo renders itself,
+# datasets + sqlite recreated; media uploads are user data)
+mini-services/argus-cv/data/
+db/*.db
+db/*.db-journal
+!db/.gitkeep
+
+# logs / debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+dev.log
+dev.out.log
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+local-*
+.claude
+.z-ai-config
+prompt
+test
+
+# environment variables: never commit local environment files
+.env
+.env.*
+!.env.example
+
+# platform / workspace dirs that are not part of the app source
+/skills/
+/upload/
+/download/
+/tool-results/
+.vercel

@@ -1,0 +1,16 @@
+# ARGUS-X CV engine — production python-runtime dependencies.
+# python-runtime-build.sh installs these into the deployment package
+# (uv pip install --target python-runtime/site-packages).
+# Deliberately LEAN (no torch / ultralytics): keeps the deploy package small
+# and the backend online everywhere.  The engine auto-uses YOLOv11 when
+# ultralytics IS available (sandbox / venv) and falls back to the honest
+# BG-SUB detector otherwise — see detector.yolo_available().
+fastapi
+uvicorn
+python-socketio
+psutil
+websockets
+opencv-python-headless
+numpy
+scipy
+python-multipart

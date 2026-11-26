@@ -1,0 +1,21 @@
+# ARGUS-X CV engine — full LOCAL development dependencies (VS Code setup).
+#
+#   python -m venv .venv
+#   .venv/bin/pip install -r mini-services/argus-cv/requirements.txt   (Linux/macOS)
+#   .venv\Scripts\pip install -r mini-services\argus-cv\requirements.txt   (Windows)
+#
+# NOTE on torch: on Windows/macOS `pip install ultralytics` pulls the CPU
+# wheel automatically. On Linux PyPI torch bundles CUDA (~2 GB+); for a lean
+# CPU-only install run first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# then this file.
+ultralytics
+fastapi
+uvicorn
+python-socketio
+psutil
+websockets
+opencv-python-headless
+numpy
+scipy
+python-multipart
